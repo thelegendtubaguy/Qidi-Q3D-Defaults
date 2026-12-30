@@ -1,0 +1,14 @@
+{
+    "hardware_candidates": [
+        "QD_Q3D",
+        "Q3D"
+    ],
+    "device_type": "Q3D",
+    "current_version": "00.00.00.01",
+    "region": "NA",
+    "version_header": "01.01",
+    "accept_language": "zh_CN",
+    "timezone": "+00:00",
+    "platform": "3DPrinter",
+    "user_agent": "xindi/4.4.23"
+}
